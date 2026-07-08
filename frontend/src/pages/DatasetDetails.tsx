@@ -4,8 +4,6 @@ import { getDataset, getRecords } from '../api'
 
 type Dataset = { _id: string; name: string; createdAt?: string; columns?: string[] }
 
-type RecordsResponse = { rows: any[]; page: number; limit: number; total: number }
-
 export default function DatasetDetails() {
   const { id } = useParams()
   const [dataset, setDataset] = useState<Dataset | null>(null)
