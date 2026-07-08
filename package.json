@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "mongoose": "^9.7.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1"
+  }
+}
